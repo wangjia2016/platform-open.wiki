@@ -22,7 +22,13 @@
  - 如何动态调整线程池各种参数（核心线程数、最大线程数等参数）
  - 如何监控线程池
 # 9、采用异步，提高程序执行效率
- - CompletableFuture 详细使用
+ - CompletableFuture 异步编排
+# 10、多级缓存
+ - redis 、guava、ehcache
+# 11、jvm调优
+ - 流量预估
+ - jvm调优
+
 
 ***
 
